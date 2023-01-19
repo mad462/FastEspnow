@@ -1,0 +1,19 @@
+{
+  "name": "FastEspnow",
+  "version": "1.0.0",
+  "keywords": "arduino, Espnow",
+  "description": "FastEspnow Arduino 库.",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "authors": {
+    "name": "CHIYoooo",
+    "email": "462897234@qq.com",
+    "url": " "
+  },
+  "license": "BSD-3-Clause",
+  "homepage": " ",
+  "frameworks": "arduino",
+  "platforms": "*"
+}

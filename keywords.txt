@@ -1,0 +1,117 @@
+#######################################
+# Syntax Coloring Map for FastEspnow
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+promiseCount		KEYWORD1
+promise		KEYWORD1
+ESPNOW		KEYWORD1
+Espnow		KEYWORD1
+head		KEYWORD1
+sn		KEYWORD1
+cmd		KEYWORD1
+len		KEYWORD1
+data	KEYWORD1
+sum	KEYWORD1
+pre_status	KEYWORD1
+failures	KEYWORD1
+address	KEYWORD1
+peer_count	KEYWORD1
+peers	KEYWORD1
+
+EhandshakeStatus	KEYWORD1
+closeConnect	KEYWORD1
+readyConnect	KEYWORD1
+openConnect	KEYWORD1
+receivedBroadcast	KEYWORD1
+hasConnected	KEYWORD1
+
+MESSAGE	KEYWORD1
+peer_info	KEYWORD1
+CConfig	KEYWORD1
+
+CMD_HANDSHAKE	KEYWORD1
+CMD_HANDSHAKE_ASK	KEYWORD1
+CMD_DISCONNECT	KEYWORD1
+CMD_SUSPEND	KEYWORD1
+CMD_ACTIVE	KEYWORD1
+CMD_HeartBeat	KEYWORD1
+CMD_PROMISE	KEYWORD1
+CMD_PROMISE_ASK	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+checkSum					KEYWORD2
+addPeer						KEYWORD2
+removePeer					KEYWORD2
+s_receive_method			KEYWORD2
+scan_method 				KEYWORD2
+s_scan_method				KEYWORD2
+s_receive_method 			KEYWORD2
+OnDataRecv 					KEYWORD2
+onDataSent					KEYWORD2
+ESPNOW 						KEYWORD2
+attach_peerOnline_cb		KEYWORD2
+attach_PeerOffline_cb		KEYWORD2
+attach_peerSupend_cb		KEYWORD2
+attach_peerActive_cb		KEYWORD2
+attach_strat_scan_cb		KEYWORD2
+attach_stop_scan_cb			KEYWORD2
+attach_RecMessage_cb		KEYWORD2
+supend						KEYWORD2
+active						KEYWORD2
+clearAllPeers				KEYWORD2
+showAllPeers				KEYWORD2
+getActivePeers				KEYWORD2
+scan						KEYWORD2
+begin						KEYWORD2
+sendMessage					KEYWORD2
+
+length 						KEYWORD2
+setSum 						KEYWORD2
+toArry 						KEYWORD2
+loadConfigurayion 			KEYWORD2
+findPeer 					KEYWORD2
+addPeerToconfig 			KEYWORD2
+removePeerToconfig 			KEYWORD2
+clearAllPeersOnconfig 		KEYWORD2
+OFFSET 						KEYWORD2
+
+#######################################
+# Instances (KEYWORD2)
+#######################################
+
+attach_peerOnline_cb KEYWORD2
+attach_PeerOffline_cb KEYWORD2
+attach_peerSupend_cb KEYWORD2
+attach_peerActive_cb KEYWORD2
+attach_strat_scan_cb KEYWORD2
+attach_stop_scan_cb KEYWORD2
+attach_RecMessage_cb KEYWORD2
+
+supend KEYWORD2
+active KEYWORD2
+clearAllPeers KEYWORD2
+getActivePeers KEYWORD2
+removePeer KEYWORD2
+
+scan KEYWORD2
+begin KEYWORD2
+openHeartBeat KEYWORD2
+closeHeartBeat KEYWORD2
+
+sendMessage KEYWORD2
+sendMessage KEYWORD2
+
+checkPromise KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+
